@@ -1,8 +1,8 @@
 class Openkite < Formula
   desc "Kubernetes desktop IDE with plugin bridge"
   homepage "https://github.com/jomakori/openkite"
-  url "https://github.com/jomakori/openkite/archive/refs/tags/v0.43.3.tar.gz"
-  sha256 "3a74142e6222b734bf217cb72369a8a78a976fd27292358f6d260c9b9f8e854f"
+  url "https://github.com/jomakori/openkite/archive/refs/tags/v0.58.0.tar.gz"
+  sha256 "0a5d0f20348ddfc258a05a275afc6013a2e81fdfcbdf943ec4157ed2e3eb6b41"
   license "MIT OR Apache-2.0"
 
   # Build-time only. The desktop link pulls webkit2gtk/gtk via pkg-config;
